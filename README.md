@@ -11,7 +11,7 @@ Projeto desenvolvido no curso "Formação Neo4J Análise de Dados com Grafos" do
 
 # Modelação de Dados
 
-    1. Usuários: id, Nome Completo, Idade, País
+    1. Usuários: CPF, Nome Completo, Idade, País
     2. Música: id, titulo, ano, álbum, tempo.
     3. Artísta: id
     4. Gênero: id
